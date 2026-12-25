@@ -1,19 +1,26 @@
-export function getYouTubeId(url) {
-    if (!url) return "7RUA0IOfar8";
-    if (url.includes('v=')) {
-        return url.split('v=')[1].split('&')[0];
+export function getYouTubeId(value) {
+    if (!value) return null;
+
+    try {
+        const url = new URL(value);
+        const host = url.hostname.replace(/^www\./, '').toLowerCase();
+
+        if (host === 'youtu.be') {
+            return url.pathname.split('/').filter(Boolean)[0] || null;
+        }
+
+        if (host === 'youtube.com' || host === 'm.youtube.com') {
+            const videoId = url.searchParams.get('v');
+            if (videoId) return videoId;
+
+            const pathParts = url.pathname.split('/').filter(Boolean);
+            if (['embed', 'shorts', 'live'].includes(pathParts[0])) {
+                return pathParts[1] || null;
+            }
+        }
+    } catch {
+        return null;
     }
-    return url.split('/').pop();
-}
 
-export function getRandomMatchScore() {
-    return Math.floor(Math.random() * 20 + 80);
-}
-
-export function getRandomDuration(hasProgress) {
-    return hasProgress ? '10 temporadas' : '2h ' + Math.floor(Math.random() * 59) + 'm';
-}
-
-export function getRandomAgeBadge() {
-    return Math.random() > 0.5 ? { text: 'A16', class: 'red-accent' } : { text: '16', class: '' };
+    return null;
 }

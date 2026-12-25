@@ -1,80 +1,55 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Netflix Clone</title>
-    <link rel="stylesheet" href="catalogo.css">
+    <title>Netflix + Alura | Catálogo demonstrativo</title>
+    <link rel="stylesheet" href="catalog.css">
+    <link rel="icon" type="image/png" href="../assets/favicon.png">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
-    <!-- Navbar -->
     <header class="navbar" id="navbar">
         <div class="navbar-left">
-            <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg"
-                alt="Netflix">
-            <nav>
+            <a href="../index.html" aria-label="Voltar à seleção de perfil">
+                <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix">
+            </a>
+            <nav aria-label="Categorias do catálogo">
                 <ul class="nav-links">
-                    <li><a href="https://www.alura.com.br/" class="active">Início</a></li>
-                    <li><a href="https://www.alura.com.br/">Séries</a></li>
-                    <li><a href="https://www.alura.com.br/">Filmes</a></li>
-                    <li><a href="https://www.alura.com.br/">Jogos</a></li>
-                    <li><a href="https://www.alura.com.br/">Bombando</a></li>
-                    <li><a href="https://www.alura.com.br/">Minha lista</a></li>
-                    <li><a href="https://www.alura.com.br/">Melhores da Alura</a></li>
+                    <li><a href="#main-content" class="active">Início</a></li>
+                    <li><a href="#epicos">Épicos</a></li>
+                    <li><a href="#series">Séries</a></li>
+                    <li><a href="#para-maratonar">Para maratonar</a></li>
+                    <li><a href="#minha-lista">Minha lista</a></li>
                 </ul>
             </nav>
         </div>
         <div class="navbar-right">
-            <i class="fas fa-search icon"></i>
-            <a href="../index.html" class="kids-link">Seu nome</a>
-            <div class="nav-notification">
-                <i class="fas fa-bell icon"></i>
-                <span class="notification-badge">42</span>
+            <i class="fas fa-search icon" aria-hidden="true"></i>
+            <a href="../index.html" class="kids-link">Perfil</a>
+            <div class="nav-notification" aria-label="Notificações demonstrativas">
+                <i class="fas fa-bell icon" aria-hidden="true"></i>
+                <span class="notification-badge" aria-hidden="true">0</span>
             </div>
-            <a href="../index.html" class="profile-menu" style="text-decoration: none; color: inherit;">
-                <img class="profile-icon" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png"
-                    alt="Profile">
-                <i class="fas fa-caret-down icon" style="font-size: 14px; margin-left: 5px;"></i>
+            <a href="../index.html" class="profile-menu" aria-label="Voltar à seleção de perfil">
+                <img class="profile-icon" src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="">
+                <i class="fas fa-caret-down icon" aria-hidden="true"></i>
             </a>
         </div>
     </header>
 
-    <!-- Sliders Container -->
-    <main class="sliders-container" id="main-content">
-        <!-- Javascript will inject the rows here -->
+    <main class="sliders-container" id="main-content" aria-label="Catálogo de demonstração">
+        <!-- As categorias e os cartões são inseridos pelo JavaScript. -->
     </main>
 
-    <!-- Footer -->
     <footer>
         <div class="footer-content">
-            <a href="https://www.alura.com.br/" target="_blank">
-                <p>Imersão Alura AI</p>
-            </a>
-            <ul class="footer-links">
-                <li><a href="https://www.alura.com.br/" target="_blank">Perguntas frequentes</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Centro de ajuda</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Conta</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Imprensa</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Relações com investidores</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Carreiras</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Formas de assistir</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Termos de uso</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Privacidade</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Preferências de cookies</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Informações corporativas</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Entre em contato</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Teste de velocidade</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Avisos legais</a></li>
-                <li><a href="https://www.alura.com.br/" target="_blank">Só na Netflix</a></li>
-            </ul>
+            <p>Projeto educacional inspirado em interfaces de streaming. Não é afiliado nem representa um serviço oficial da Netflix ou da Alura.</p>
+            <p>Cartazes, fontes e trailers podem ser carregados de serviços externos e exigem conexão com a internet.</p>
         </div>
     </footer>
 
     <script type="module" src="js/main.js"></script>
 </body>
-
 </html>
